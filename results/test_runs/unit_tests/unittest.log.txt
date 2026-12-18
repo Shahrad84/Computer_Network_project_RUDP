@@ -1,0 +1,8 @@
+test_checksum_round_trip (test_packet_checksum.PacketChecksumTests.test_checksum_round_trip) ... ok
+test_corruption_detected (test_packet_checksum.PacketChecksumTests.test_corruption_detected) ... ok
+test_packet_encode_decode (test_packet_checksum.PacketChecksumTests.test_packet_encode_decode) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

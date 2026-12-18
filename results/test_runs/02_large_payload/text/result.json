@@ -1,0 +1,13 @@
+{
+  "test": "02_large_payload",
+  "kind": "text",
+  "expected": "success",
+  "passed": true,
+  "client_return_code": 0,
+  "payload_bytes": 12000,
+  "payload_sha256": "e779bcbb8cc087b3acfaeff3aa771f6eb84c832659f0968d3a2adb6e99a26369",
+  "received_match": true,
+  "elapsed_seconds": 0.771,
+  "error": null,
+  "run_directory": "results/test_runs/02_large_payload/text"
+}

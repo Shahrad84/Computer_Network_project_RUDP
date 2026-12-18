@@ -1,0 +1,13 @@
+{
+  "test": "12_temporary_outage_both_directions",
+  "kind": "text",
+  "expected": "success",
+  "passed": true,
+  "client_return_code": 0,
+  "payload_bytes": 1800,
+  "payload_sha256": "645c9e2ddd530f3c4f26d76dcc6c5769e56049eb74b51a5d2ea7970ec6969424",
+  "received_match": true,
+  "elapsed_seconds": 2.577,
+  "error": null,
+  "run_directory": "results/test_runs/12_temporary_outage_both_directions/text"
+}

@@ -1,0 +1,123 @@
+RUDP server listening on 127.0.0.1:55689
+Log: logs/server_20261208_175645.log
+Logical session established.
+2026-12-08 17:56:46.210 [INFO] [PROTOCOL][START_ACCEPTED] msg=0 total=0
+2026-12-08 17:56:46.211 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.212 [INFO] [PROTOCOL][START_ACCEPTED] msg=1 total=12000
+2026-12-08 17:56:46.212 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.213 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=0 bytes=256
+2026-12-08 17:56:46.213 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.214 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=1 bytes=256
+2026-12-08 17:56:46.215 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.215 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=2 bytes=256
+2026-12-08 17:56:46.216 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.217 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=3 bytes=256
+2026-12-08 17:56:46.217 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.218 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=4 bytes=256
+2026-12-08 17:56:46.218 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.220 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=5 bytes=256
+2026-12-08 17:56:46.220 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.221 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=6 bytes=256
+2026-12-08 17:56:46.221 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.222 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=7 bytes=256
+2026-12-08 17:56:46.222 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.223 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=8 bytes=256
+2026-12-08 17:56:46.223 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.224 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=9 bytes=256
+2026-12-08 17:56:46.224 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.225 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=10 bytes=256
+2026-12-08 17:56:46.225 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.226 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=11 bytes=256
+2026-12-08 17:56:46.226 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.227 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=12 bytes=256
+2026-12-08 17:56:46.227 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.229 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=13 bytes=256
+2026-12-08 17:56:46.229 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.230 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=14 bytes=256
+2026-12-08 17:56:46.230 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.231 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=15 bytes=256
+2026-12-08 17:56:46.231 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.232 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=16 bytes=256
+2026-12-08 17:56:46.232 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.232 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=17 bytes=256
+2026-12-08 17:56:46.233 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.234 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=18 bytes=256
+2026-12-08 17:56:46.234 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.236 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=19 bytes=256
+2026-12-08 17:56:46.236 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.237 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=20 bytes=256
+2026-12-08 17:56:46.237 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.238 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=21 bytes=256
+2026-12-08 17:56:46.238 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.239 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=22 bytes=256
+2026-12-08 17:56:46.239 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.240 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=23 bytes=256
+2026-12-08 17:56:46.240 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.241 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=24 bytes=256
+2026-12-08 17:56:46.241 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.242 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=25 bytes=256
+2026-12-08 17:56:46.242 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.242 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=26 bytes=256
+2026-12-08 17:56:46.243 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.243 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=27 bytes=256
+2026-12-08 17:56:46.243 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.244 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=28 bytes=256
+2026-12-08 17:56:46.244 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.245 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=29 bytes=256
+2026-12-08 17:56:46.245 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.246 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=30 bytes=256
+2026-12-08 17:56:46.246 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.247 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=31 bytes=256
+2026-12-08 17:56:46.247 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.247 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=32 bytes=256
+2026-12-08 17:56:46.247 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.248 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=33 bytes=256
+2026-12-08 17:56:46.248 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.249 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=34 bytes=256
+2026-12-08 17:56:46.249 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.250 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=35 bytes=256
+2026-12-08 17:56:46.250 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.251 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=36 bytes=256
+2026-12-08 17:56:46.251 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.251 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=37 bytes=256
+2026-12-08 17:56:46.252 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.252 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=38 bytes=256
+2026-12-08 17:56:46.252 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.253 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=39 bytes=256
+2026-12-08 17:56:46.253 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.254 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=40 bytes=256
+2026-12-08 17:56:46.254 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.255 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=41 bytes=256
+2026-12-08 17:56:46.255 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.256 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=42 bytes=256
+2026-12-08 17:56:46.256 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.257 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=43 bytes=256
+2026-12-08 17:56:46.257 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.257 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=44 bytes=256
+2026-12-08 17:56:46.258 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.258 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=45 bytes=256
+2026-12-08 17:56:46.258 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.259 [INFO] [PROTOCOL][DATA_ACCEPTED] msg=1 seq=46 bytes=224
+2026-12-08 17:56:46.259 [INFO] [EMULATOR][SEND] server ACK bytes=36
+2026-12-08 17:56:46.260 [INFO] [PROTOCOL][MESSAGE_COMPLETE] msg=1 bytes=12000
+
+[CLIENT TEXT] large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text-large-text2026-12-08 17:56:46.260 [INFO] [EMULATOR][SEND] server ACK bytes=36
+
+2026-12-08 17:56:46.260 [INFO] [PROTOCOL][SEND] type=START msg=1073741825 seq=0 attempt=1
+2026-12-08 17:56:46.261 [INFO] [EMULATOR][SEND] server START bytes=39
+2026-12-08 17:56:46.261 [INFO] [PROTOCOL][ACK_RECEIVED] ack=0 msg=1073741825 flags=1
+2026-12-08 17:56:46.261 [INFO] [PROTOCOL][ACKED] type=START msg=1073741825 seq=0
+2026-12-08 17:56:46.261 [INFO] [PROTOCOL][SEND] type=DATA msg=1073741825 seq=0 attempt=1
+2026-12-08 17:56:46.261 [INFO] [EMULATOR][SEND] server DATA bytes=71
+2026-12-08 17:56:46.262 [INFO] [PROTOCOL][ACK_RECEIVED] ack=0 msg=1073741825 flags=2
+2026-12-08 17:56:46.262 [INFO] [PROTOCOL][ACKED] type=DATA msg=1073741825 seq=0
+  [TX] DATA 1/1 (35 bytes)
+2026-12-08 17:56:46.262 [INFO] [PROTOCOL][SEND] type=END msg=1073741825 seq=1 attempt=1
+2026-12-08 17:56:46.262 [INFO] [EMULATOR][SEND] server END bytes=36
+2026-12-08 17:56:46.263 [INFO] [PROTOCOL][ACK_RECEIVED] ack=1 msg=1073741825 flags=3
+2026-12-08 17:56:46.263 [INFO] [PROTOCOL][ACKED] type=END msg=1073741825 seq=1
+2026-12-08 17:56:46.263 [INFO] [METRICS][SEND] useful_bytes=35 elapsed_s=0.002569 throughput_KBps=13.303 data_packets_sent_including_retries=1 retransmissions=0
+[SERVER] Reliable response sent; waiting for next client message.
+2026-12-08 17:56:46.263 [INFO] [PROTOCOL][SESSION_CLOSE] session=5422133613393322327
+[SERVER] Client closed the logical session.
+2026-12-08 17:56:46.263 [INFO] [EMULATOR][SEND] server ACK bytes=36

@@ -1,0 +1,13 @@
+{
+  "test": "01_clean",
+  "kind": "file",
+  "expected": "success",
+  "passed": true,
+  "client_return_code": 0,
+  "payload_bytes": 1800,
+  "payload_sha256": "57549eae171ed7c32632f8ee64fcff101b7f656307721e246c1caeb62a70b8b7",
+  "received_match": true,
+  "elapsed_seconds": 0.722,
+  "error": null,
+  "run_directory": "results/test_runs/01_clean/file"
+}
